@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f3f1eb">
+    <meta
+      name="description"
+      content="A portfolio of software projects and experiments."
+    >
+    <title>Gideon — Developer Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main class="portfolio">
+      <nav class="topbar" aria-label="Primary navigation">
+        <a class="brand" href="#" aria-label="Back to top">
+          <span class="brand-mark" aria-hidden="true">G</span>
+          <span>Gideon</span>
+        </a>
+        <div class="topbar-links">
+          <a href="#web-apps-heading">Web apps</a>
+          <a href="#projects-heading">Repositories</a>
+          <a href="https://github.com/1702233" target="_blank" rel="noopener noreferrer">
+            GitHub ↗
+          </a>
+        </div>
+      </nav>
+
+      <header class="intro" id="top">
+        <div class="intro-main">
+          <p class="eyebrow"><span aria-hidden="true"></span> Developer portfolio</p>
+          <h1>Building useful<br><em>things</em> from code.</h1>
+        </div>
+        <div class="intro-side">
+          <p>
+            A collection of apps, tools, and experiments spanning web,
+            desktop, databases, and hardware.
+          </p>
+          <a class="intro-link" href="#web-apps-heading">
+            Explore the work <span aria-hidden="true">↓</span>
+          </a>
+        </div>
+      </header>
+
+      <section class="web-apps" aria-labelledby="web-apps-heading">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">Interactive work</p>
+            <h2 id="web-apps-heading">Web apps</h2>
+          </div>
+          <p class="web-app-count">01 app</p>
+        </div>
+        <div class="project-grid" id="web-app-grid"></div>
+      </section>
+
+      <section class="projects" aria-labelledby="projects-heading">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">Repository area</p>
+            <h2 id="projects-heading">Selected projects</h2>
+          </div>
+          <p class="project-count" id="project-count" aria-live="polite"></p>
+        </div>
+        <div class="project-filters" aria-label="Filter projects">
+          <button class="filter-button is-active" type="button" data-filter="All">All</button>
+          <button class="filter-button" type="button" data-filter="Public">Public</button>
+          <button class="filter-button" type="button" data-filter="Private">Private</button>
+        </div>
+        <div class="project-grid" id="project-grid"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Designed and built by Gideon.</p>
+      <a href="#top">Back to top ↑</a>
+    </footer>
+  </body>
+</html>
