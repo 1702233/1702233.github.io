@@ -119,6 +119,14 @@ const webApps = [
     icon: "☼",
     url: "https://1702233.github.io/rise-and-set/",
     repositoryUrl: "https://github.com/1702233/rise-and-set"
+  },
+  {
+    title: "Stargazer",
+    category: "Stargazing · 14-night forecast",
+    description: "Search any location for a 14-night sky forecast, with 1–100 scores based on cloud cover and astronomical darkness.",
+    icon: "✳",
+    url: "https://1702233.github.io/stargazer/",
+    repositoryUrl: "https://github.com/1702233/stargazer"
   }
 ];
 
